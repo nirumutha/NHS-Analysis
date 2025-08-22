@@ -1,0 +1,441 @@
+Category,Metric,Date,Value
+Coverage,Open active practices,2023-03-01,6442.0
+,Count of practices included,2023-03-01,6373.0
+,Practice coverage,2023-03-01,0.989
+,Registered patients at open active practices,2023-03-01,62359675.0
+,Registered patients at included practices,2023-03-01,62264863.0
+,Patient coverage,2023-03-01,0.998
+Working Days,Number of working weekdays,2023-03-01,23.0
+Appointment Count,"Total count of appointments1,13",2023-03-01,31523173.0
+,Estimated England total count of appointments2,2023-03-01,31570000.0
+,Covid Vaccination appointments removed from GP Appointments Data return 8,2023-03-01,637.0
+,"Covid Vaccination delivered by practice/PCN 9, 11",2023-03-01,3323.0
+,"Estimated England total count of appointment including covid vaccinations 9,10",2023-03-01,31573323.0
+"Appointment Status3,4",Attended,2023-03-01,28597325.0
+,Did Not Attend,2023-03-01,1452175.0
+,Unknown Status,2023-03-01,1473673.0
+SDS Role Group12,GP,2023-03-01,14965121.0
+,Nurses,2023-03-01,6581666.0
+,Other Direct Patient Care,2023-03-01,6990706.0
+,Data Quality,2023-03-01,1681734.0
+,Unknown SDS Role Group,2023-03-01,1303946.0
+Appointment Mode5,Face-to-Face,2023-03-01,22009260.0
+,Home Visit,2023-03-01,261624.0
+,Telephone,2023-03-01,8389094.0
+,Video/Online,2023-03-01,211000.0
+,Unknown Mode6,2023-03-01,652195.0
+Time between Booking Date and Appointment Date,Same Day,2023-03-01,13626600.0
+,1 Day,2023-03-01,2577861.0
+,2 to 7 Days,2023-03-01,5968023.0
+,8  to 14 Days,2023-03-01,4105317.0
+,15  to 21 Days,2023-03-01,2359862.0
+,22  to 28 Days,2023-03-01,1538151.0
+,More than 28 Days,2023-03-01,1313844.0
+,Unknown / Data Quality,2023-03-01,33515.0
+Service Setting,General Practice,2023-03-01,28894867.0
+,Primary Care Network,2023-03-01,1162472.0
+,Extended Access Provision,2023-03-01,291971.0
+,Other,2023-03-01,552891.0
+,Unmapped Service Setting,2023-03-01,620972.0
+Context Type,Care Related Encounter,2023-03-01,28139472.0
+National Category,General Consultation Acute,2023-03-01,6071796.0
+,General Consultation Routine,2023-03-01,10649526.0
+,Planned Clinics,2023-03-01,3468140.0
+,Planned Clinical Procedure,2023-03-01,2684099.0
+,Unplanned Clinical Activity,2023-03-01,334336.0
+,Walk-in,2023-03-01,41657.0
+,Clinical Triage,2023-03-01,3509044.0
+,Home Visit,2023-03-01,249788.0
+,Care Home Visit,2023-03-01,70378.0
+,Group Consultation and Group Education,2023-03-01,8165.0
+,Structured Medication Review,2023-03-01,260937.0
+,Patient contact during Care Home Round,2023-03-01,259485.0
+,Care Home Needs Assessment & Personalised Care and Support Planning,2023-03-01,44658.0
+,Social Prescribing Service,2023-03-01,84155.0
+,Service provided by organisation external to the practice,2023-03-01,112121.0
+,Non-contractual chargeable work,2023-03-01,14783.0
+,Care Related Encounter but does not fit into any other category,2023-03-01,276404.0
+,Inconsistent Mapping,2023-03-01,2762729.0
+,National Category Unmapped,2023-03-01,620972.0
+Healthcare Professional,GP,2023-03-01,15198581.0
+,Other Practice staff,2023-03-01,15558080.0
+,Unknown HCP,2023-03-01,766512.0
+"Appointment Status3, 4",Attended,2023-03-01,0.907
+,Did Not Attend,2023-03-01,0.046
+,Unknown Status,2023-03-01,0.047
+SDS Role Group12,GP,2023-03-01,0.475
+,Nurses,2023-03-01,0.209
+,Other Direct Patient Care,2023-03-01,0.222
+,Data Quality,2023-03-01,0.053
+,Unknown SDS Role Group,2023-03-01,0.041
+Appointment Mode5,Face-to-Face,2023-03-01,0.698
+,Home Visit,2023-03-01,0.008
+,Telephone,2023-03-01,0.266
+,Video/Online,2023-03-01,0.007
+,Unknown Mode6,2023-03-01,0.021
+Time between Booking Date and Appointment Date,Same Day,2023-03-01,0.432
+,1 Day,2023-03-01,0.082
+,2 to 7 Days,2023-03-01,0.189
+,8  to 14 Days,2023-03-01,0.13
+,15  to 21 Days,2023-03-01,0.075
+,22  to 28 Days,2023-03-01,0.049
+,More than 28 Days,2023-03-01,0.042
+,Unknown / Data Quality,2023-03-01,0.001
+Service Setting,General Practice,2023-03-01,0.917
+,Primary Care Network,2023-03-01,0.037
+,Extended Access Provision,2023-03-01,0.009
+,Other,2023-03-01,0.018
+,Unmapped Service Setting,2023-03-01,0.02
+Context Type,Care Related Encounter,2023-03-01,0.893
+National Category,General Consultation Acute,2023-03-01,0.193
+,General Consultation Routine,2023-03-01,0.338
+,Planned Clinics,2023-03-01,0.11
+,Planned Clinical Procedure,2023-03-01,0.085
+,Unplanned Clinical Activity,2023-03-01,0.011
+,Walk-in,2023-03-01,0.001
+,Clinical Triage,2023-03-01,0.111
+,Home Visit,2023-03-01,0.008
+,Care Home Visit,2023-03-01,0.002
+,Group Consultation and Group Education,2023-03-01,0.0
+,Structured Medication Review,2023-03-01,0.008
+,Patient contact during Care Home Round,2023-03-01,0.008
+,Care Home Needs Assessment & Personalised Care and Support Planning,2023-03-01,0.001
+,Social Prescribing Service,2023-03-01,0.003
+,Service provided by organisation external to the practice,2023-03-01,0.004
+,Non-contractual chargeable work,2023-03-01,0.0
+,Care Related Encounter but does not fit into any other category,2023-03-01,0.009
+,Inconsistent Mapping,2023-03-01,0.088
+,National Category Unmapped,2023-03-01,0.02
+Healthcare Professional12,GP,2023-03-01,0.482
+,Other Practice staff,2023-03-01,0.494
+,Unknown HCP,2023-03-01,0.024
+Coverage,Open active practices,2023-02-01,6446.0
+,Count of practices included,2023-02-01,6381.0
+,Practice coverage,2023-02-01,0.99
+,Registered patients at open active practices,2023-02-01,62300161.0
+,Registered patients at included practices,2023-02-01,62229118.0
+,Patient coverage,2023-02-01,0.999
+Working Days,Number of working weekdays,2023-02-01,20.0
+Appointment Count,"Total count of appointments1,13",2023-02-01,27258436.0
+,Estimated England total count of appointments2,2023-02-01,27290000.0
+,Covid Vaccination appointments removed from GP Appointments Data return 8,2023-02-01,3403.0
+,"Covid Vaccination delivered by practice/PCN 9, 11",2023-02-01,26121.0
+,"Estimated England total count of appointment including covid vaccinations 9,10",2023-02-01,27316121.0
+"Appointment Status3,4",Attended,2023-02-01,24980526.0
+,Did Not Attend,2023-02-01,1228342.0
+,Unknown Status,2023-02-01,1049568.0
+SDS Role Group12,GP,2023-02-01,12908078.0
+,Nurses,2023-02-01,5712574.0
+,Other Direct Patient Care,2023-02-01,6054011.0
+,Data Quality,2023-02-01,1441959.0
+,Unknown SDS Role Group,2023-02-01,1141814.0
+Appointment Mode5,Face-to-Face,2023-02-01,19040433.0
+,Home Visit,2023-02-01,224099.0
+,Telephone,2023-02-01,7251148.0
+,Video/Online,2023-02-01,170070.0
+,Unknown Mode6,2023-02-01,572686.0
+Time between Booking Date and Appointment Date,Same Day,2023-02-01,11991289.0
+,1 Day,2023-02-01,2183012.0
+,2 to 7 Days,2023-02-01,5281400.0
+,8  to 14 Days,2023-02-01,3657535.0
+,15  to 21 Days,2023-02-01,2026395.0
+,22  to 28 Days,2023-02-01,1209960.0
+,More than 28 Days,2023-02-01,879646.0
+,Unknown / Data Quality,2023-02-01,29199.0
+Service Setting,General Practice,2023-02-01,24977308.0
+,Primary Care Network,2023-02-01,996806.0
+,Extended Access Provision,2023-02-01,257026.0
+,Other,2023-02-01,481613.0
+,Unmapped Service Setting,2023-02-01,545683.0
+Context Type,Care Related Encounter,2023-02-01,24332385.0
+National Category,General Consultation Acute,2023-02-01,5284859.0
+,General Consultation Routine,2023-02-01,9163176.0
+,Planned Clinics,2023-02-01,2970205.0
+,Planned Clinical Procedure,2023-02-01,2318269.0
+,Unplanned Clinical Activity,2023-02-01,292697.0
+,Walk-in,2023-02-01,38513.0
+,Clinical Triage,2023-02-01,3074012.0
+,Home Visit,2023-02-01,218388.0
+,Care Home Visit,2023-02-01,62249.0
+,Group Consultation and Group Education,2023-02-01,6817.0
+,Structured Medication Review,2023-02-01,225057.0
+,Patient contact during Care Home Round,2023-02-01,212111.0
+,Care Home Needs Assessment & Personalised Care and Support Planning,2023-02-01,39526.0
+,Social Prescribing Service,2023-02-01,70111.0
+,Service provided by organisation external to the practice,2023-02-01,95027.0
+,Non-contractual chargeable work,2023-02-01,12406.0
+,Care Related Encounter but does not fit into any other category,2023-02-01,248962.0
+,Inconsistent Mapping,2023-02-01,2380368.0
+,National Category Unmapped,2023-02-01,545683.0
+Healthcare Professional,GP,2023-02-01,13117840.0
+,Other Practice staff,2023-02-01,13470206.0
+,Unknown HCP,2023-02-01,670390.0
+"Appointment Status3, 4",Attended,2023-02-01,0.916
+,Did Not Attend,2023-02-01,0.045
+,Unknown Status,2023-02-01,0.039
+SDS Role Group12,GP,2023-02-01,0.474
+,Nurses,2023-02-01,0.21
+,Other Direct Patient Care,2023-02-01,0.222
+,Data Quality,2023-02-01,0.053
+,Unknown SDS Role Group,2023-02-01,0.042
+Appointment Mode5,Face-to-Face,2023-02-01,0.699
+,Home Visit,2023-02-01,0.008
+,Telephone,2023-02-01,0.266
+,Video/Online,2023-02-01,0.006
+,Unknown Mode6,2023-02-01,0.021
+Time between Booking Date and Appointment Date,Same Day,2023-02-01,0.44
+,1 Day,2023-02-01,0.08
+,2 to 7 Days,2023-02-01,0.194
+,8  to 14 Days,2023-02-01,0.134
+,15  to 21 Days,2023-02-01,0.074
+,22  to 28 Days,2023-02-01,0.044
+,More than 28 Days,2023-02-01,0.032
+,Unknown / Data Quality,2023-02-01,0.001
+Service Setting,General Practice,2023-02-01,0.916
+,Primary Care Network,2023-02-01,0.037
+,Extended Access Provision,2023-02-01,0.009
+,Other,2023-02-01,0.018
+,Unmapped Service Setting,2023-02-01,0.02
+Context Type,Care Related Encounter,2023-02-01,0.893
+National Category,General Consultation Acute,2023-02-01,0.194
+,General Consultation Routine,2023-02-01,0.336
+,Planned Clinics,2023-02-01,0.109
+,Planned Clinical Procedure,2023-02-01,0.085
+,Unplanned Clinical Activity,2023-02-01,0.011
+,Walk-in,2023-02-01,0.001
+,Clinical Triage,2023-02-01,0.113
+,Home Visit,2023-02-01,0.008
+,Care Home Visit,2023-02-01,0.002
+,Group Consultation and Group Education,2023-02-01,0.0
+,Structured Medication Review,2023-02-01,0.008
+,Patient contact during Care Home Round,2023-02-01,0.008
+,Care Home Needs Assessment & Personalised Care and Support Planning,2023-02-01,0.001
+,Social Prescribing Service,2023-02-01,0.003
+,Service provided by organisation external to the practice,2023-02-01,0.003
+,Non-contractual chargeable work,2023-02-01,0.0
+,Care Related Encounter but does not fit into any other category,2023-02-01,0.009
+,Inconsistent Mapping,2023-02-01,0.087
+,National Category Unmapped,2023-02-01,0.02
+Healthcare Professional12,GP,2023-02-01,0.481
+,Other Practice staff,2023-02-01,0.494
+,Unknown HCP,2023-02-01,0.025
+Coverage,Open active practices,2023-01-01,6454.0
+,Count of practices included,2023-01-01,6386.0
+,Practice coverage,2023-01-01,0.989
+,Registered patients at open active practices,2023-01-01,62230058.0
+,Registered patients at included practices,2023-01-01,62161709.0
+,Patient coverage,2023-01-01,0.999
+Working Days,Number of working weekdays,2023-01-01,21.0
+Appointment Count,"Total count of appointments1,13",2023-01-01,29443621.0
+,Estimated England total count of appointments2,2023-01-01,29480000.0
+,Covid Vaccination appointments removed from GP Appointments Data return 8,2023-01-01,11233.0
+,"Covid Vaccination delivered by practice/PCN 9, 11",2023-01-01,64659.0
+,"Estimated England total count of appointment including covid vaccinations 9,10",2023-01-01,29544659.0
+"Appointment Status3,4",Attended,2023-01-01,27058190.0
+,Did Not Attend,2023-01-01,1306164.0
+,Unknown Status,2023-01-01,1079267.0
+SDS Role Group12,GP,2023-01-01,14043415.0
+,Nurses,2023-01-01,6225857.0
+,Other Direct Patient Care,2023-01-01,6417236.0
+,Data Quality,2023-01-01,1534236.0
+,Unknown SDS Role Group,2023-01-01,1222877.0
+Appointment Mode5,Face-to-Face,2023-01-01,20426562.0
+,Home Visit,2023-01-01,247341.0
+,Telephone,2023-01-01,7985199.0
+,Video/Online,2023-01-01,182521.0
+,Unknown Mode6,2023-01-01,601998.0
+Time between Booking Date and Appointment Date,Same Day,2023-01-01,13334119.0
+,1 Day,2023-01-01,2438014.0
+,2 to 7 Days,2023-01-01,5988088.0
+,8  to 14 Days,2023-01-01,3377925.0
+,15  to 21 Days,2023-01-01,1850939.0
+,22  to 28 Days,2023-01-01,1175207.0
+,More than 28 Days,2023-01-01,1249344.0
+,Unknown / Data Quality,2023-01-01,29985.0
+Service Setting,General Practice,2023-01-01,27023983.0
+,Primary Care Network,2023-01-01,1040682.0
+,Extended Access Provision,2023-01-01,274360.0
+,Other,2023-01-01,523276.0
+,Unmapped Service Setting,2023-01-01,581320.0
+Context Type,Care Related Encounter,2023-01-01,26321885.0
+National Category,General Consultation Acute,2023-01-01,5708523.0
+,General Consultation Routine,2023-01-01,9895603.0
+,Planned Clinics,2023-01-01,3193031.0
+,Planned Clinical Procedure,2023-01-01,2496468.0
+,Unplanned Clinical Activity,2023-01-01,309982.0
+,Walk-in,2023-01-01,42120.0
+,Clinical Triage,2023-01-01,3388250.0
+,Home Visit,2023-01-01,243309.0
+,Care Home Visit,2023-01-01,72331.0
+,Group Consultation and Group Education,2023-01-01,7160.0
+,Structured Medication Review,2023-01-01,239012.0
+,Patient contact during Care Home Round,2023-01-01,213973.0
+,Care Home Needs Assessment & Personalised Care and Support Planning,2023-01-01,44088.0
+,Social Prescribing Service,2023-01-01,71348.0
+,Service provided by organisation external to the practice,2023-01-01,98856.0
+,Non-contractual chargeable work,2023-01-01,13440.0
+,Care Related Encounter but does not fit into any other category,2023-01-01,284391.0
+,Inconsistent Mapping,2023-01-01,2540416.0
+,National Category Unmapped,2023-01-01,581320.0
+Healthcare Professional,GP,2023-01-01,14275754.0
+,Other Practice staff,2023-01-01,14459258.0
+,Unknown HCP,2023-01-01,708609.0
+"Appointment Status3, 4",Attended,2023-01-01,0.919
+,Did Not Attend,2023-01-01,0.044
+,Unknown Status,2023-01-01,0.037
+SDS Role Group12,GP,2023-01-01,0.477
+,Nurses,2023-01-01,0.211
+,Other Direct Patient Care,2023-01-01,0.218
+,Data Quality,2023-01-01,0.052
+,Unknown SDS Role Group,2023-01-01,0.042
+Appointment Mode5,Face-to-Face,2023-01-01,0.694
+,Home Visit,2023-01-01,0.008
+,Telephone,2023-01-01,0.271
+,Video/Online,2023-01-01,0.006
+,Unknown Mode6,2023-01-01,0.02
+Time between Booking Date and Appointment Date,Same Day,2023-01-01,0.453
+,1 Day,2023-01-01,0.083
+,2 to 7 Days,2023-01-01,0.203
+,8  to 14 Days,2023-01-01,0.115
+,15  to 21 Days,2023-01-01,0.063
+,22  to 28 Days,2023-01-01,0.04
+,More than 28 Days,2023-01-01,0.042
+,Unknown / Data Quality,2023-01-01,0.001
+Service Setting,General Practice,2023-01-01,0.918
+,Primary Care Network,2023-01-01,0.035
+,Extended Access Provision,2023-01-01,0.009
+,Other,2023-01-01,0.018
+,Unmapped Service Setting,2023-01-01,0.02
+Context Type,Care Related Encounter,2023-01-01,1.0
+National Category,General Consultation Acute,2023-01-01,0.0
+,General Consultation Routine,2023-01-01,0.0
+,Planned Clinics,2023-01-01,0.0
+,Planned Clinical Procedure,2023-01-01,0.0
+,Unplanned Clinical Activity,2023-01-01,0.0
+,Walk-in,2023-01-01,0.0
+,Clinical Triage,2023-01-01,0.0
+,Home Visit,2023-01-01,0.0
+,Care Home Visit,2023-01-01,0.0
+,Group Consultation and Group Education,2023-01-01,0.0
+,Structured Medication Review,2023-01-01,0.0
+,Patient contact during Care Home Round,2023-01-01,0.0
+,Care Home Needs Assessment & Personalised Care and Support Planning,2023-01-01,0.0
+,Social Prescribing Service,2023-01-01,0.0
+,Service provided by organisation external to the practice,2023-01-01,0.0
+,Non-contractual chargeable work,2023-01-01,0.0
+,Care Related Encounter but does not fit into any other category,2023-01-01,0.0
+,Inconsistent Mapping,2023-01-01,0.086
+,National Category Unmapped,2023-01-01,0.02
+Healthcare Professional12,GP,2023-01-01,0.485
+,Other Practice staff,2023-01-01,0.491
+,Unknown HCP,2023-01-01,0.024
+Coverage,Open active practices,2022-12-01,6455.0
+,Count of practices included,2022-12-01,6388.0
+,Practice coverage,2022-12-01,0.99
+,Registered patients at open active practices,2022-12-01,62175367.0
+,Registered patients at included practices,2022-12-01,62104419.0
+,Patient coverage,2022-12-01,0.999
+Working Days,Number of working weekdays,2022-12-01,20.0
+Appointment Count,"Total count of appointments1,13",2022-12-01,26754371.0
+,Estimated England total count of appointments2,2022-12-01,26780000.0
+,Covid Vaccination appointments removed from GP Appointments Data return 8,2022-12-01,67225.0
+,"Covid Vaccination delivered by practice/PCN 9, 11",2022-12-01,222276.0
+,"Estimated England total count of appointment including covid vaccinations 9,10",2022-12-01,27002276.0
+"Appointment Status3,4",Attended,2022-12-01,24334992.0
+,Did Not Attend,2022-12-01,1325471.0
+,Unknown Status,2022-12-01,1093908.0
+SDS Role Group12,GP,2022-12-01,13044787.0
+,Nurses,2022-12-01,5504599.0
+,Other Direct Patient Care,2022-12-01,5556184.0
+,Data Quality,2022-12-01,1355563.0
+,Unknown SDS Role Group,2022-12-01,1293238.0
+Appointment Mode5,Face-to-Face,2022-12-01,18263585.0
+,Home Visit,2022-12-01,218633.0
+,Telephone,2022-12-01,7429996.0
+,Video/Online,2022-12-01,154132.0
+,Unknown Mode6,2022-12-01,688025.0
+Time between Booking Date and Appointment Date,Same Day,2022-12-01,12864209.0
+,1 Day,2022-12-01,2201488.0
+,2 to 7 Days,2022-12-01,4495159.0
+,8  to 14 Days,2022-12-01,3189787.0
+,15  to 21 Days,2022-12-01,1828458.0
+,22  to 28 Days,2022-12-01,1140693.0
+,More than 28 Days,2022-12-01,1011735.0
+,Unknown / Data Quality,2022-12-01,22842.0
+Service Setting,General Practice,2022-12-01,24491374.0
+,Primary Care Network,2022-12-01,867574.0
+,Extended Access Provision,2022-12-01,255705.0
+,Other,2022-12-01,476302.0
+,Unmapped Service Setting,2022-12-01,663416.0
+Context Type,Care Related Encounter,2022-12-01,23813558.0
+National Category,General Consultation Acute,2022-12-01,5509564.0
+,General Consultation Routine,2022-12-01,8616874.0
+,Planned Clinics,2022-12-01,2773479.0
+,Planned Clinical Procedure,2022-12-01,2212828.0
+,Unplanned Clinical Activity,2022-12-01,320373.0
+,Walk-in,2022-12-01,38826.0
+,Clinical Triage,2022-12-01,3232862.0
+,Home Visit,2022-12-01,218366.0
+,Care Home Visit,2022-12-01,63597.0
+,Group Consultation and Group Education,2022-12-01,5658.0
+,Structured Medication Review,2022-12-01,204075.0
+,Patient contact during Care Home Round,2022-12-01,171091.0
+,Care Home Needs Assessment & Personalised Care and Support Planning,2022-12-01,38611.0
+,Social Prescribing Service,2022-12-01,55107.0
+,Service provided by organisation external to the practice,2022-12-01,85212.0
+,Non-contractual chargeable work,2022-12-01,10902.0
+,Care Related Encounter but does not fit into any other category,2022-12-01,256133.0
+,Inconsistent Mapping,2022-12-01,2277397.0
+,National Category Unmapped,2022-12-01,663416.0
+Healthcare Professional,GP,2022-12-01,13262053.0
+,Other Practice staff,2022-12-01,12682468.0
+,Unknown HCP,2022-12-01,809850.0
+"Appointment Status3, 4",Attended,2022-12-01,0.91
+,Did Not Attend,2022-12-01,0.05
+,Unknown Status,2022-12-01,0.041
+SDS Role Group12,GP,2022-12-01,0.488
+,Nurses,2022-12-01,0.206
+,Other Direct Patient Care,2022-12-01,0.208
+,Data Quality,2022-12-01,0.051
+,Unknown SDS Role Group,2022-12-01,0.048
+Appointment Mode5,Face-to-Face,2022-12-01,0.683
+,Home Visit,2022-12-01,0.008
+,Telephone,2022-12-01,0.278
+,Video/Online,2022-12-01,0.006
+,Unknown Mode6,2022-12-01,0.026
+Time between Booking Date and Appointment Date,Same Day,2022-12-01,0.481
+,1 Day,2022-12-01,0.082
+,2 to 7 Days,2022-12-01,0.168
+,8  to 14 Days,2022-12-01,0.119
+,15  to 21 Days,2022-12-01,0.068
+,22  to 28 Days,2022-12-01,0.043
+,More than 28 Days,2022-12-01,0.038
+,Unknown / Data Quality,2022-12-01,0.001
+Service Setting,General Practice,2022-12-01,0.915
+,Primary Care Network,2022-12-01,0.032
+,Extended Access Provision,2022-12-01,0.01
+,Other,2022-12-01,0.018
+,Unmapped Service Setting,2022-12-01,0.025
+Context Type,Care Related Encounter,2022-12-01,1.0
+National Category,General Consultation Acute,2022-12-01,0.0
+,General Consultation Routine,2022-12-01,0.0
+,Planned Clinics,2022-12-01,0.0
+,Planned Clinical Procedure,2022-12-01,0.0
+,Unplanned Clinical Activity,2022-12-01,0.0
+,Walk-in,2022-12-01,0.0
+,Clinical Triage,2022-12-01,0.0
+,Home Visit,2022-12-01,0.0
+,Care Home Visit,2022-12-01,0.0
+,Group Consultation and Group Education,2022-12-01,0.0
+,Structured Medication Review,2022-12-01,0.0
+,Patient contact during Care Home Round,2022-12-01,0.0
+,Care Home Needs Assessment & Personalised Care and Support Planning,2022-12-01,0.0
+,Social Prescribing Service,2022-12-01,0.0
+,Service provided by organisation external to the practice,2022-12-01,0.0
+,Non-contractual chargeable work,2022-12-01,0.0
+,Care Related Encounter but does not fit into any other category,2022-12-01,0.0
+,Inconsistent Mapping,2022-12-01,0.085
+,National Category Unmapped,2022-12-01,0.025
+Healthcare Professional12,GP,2022-12-01,0.496
+,Other Practice staff,2022-12-01,0.474
+,Unknown HCP,2022-12-01,0.03
